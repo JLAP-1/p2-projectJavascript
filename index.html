@@ -189,6 +189,25 @@
 <section class="email-section">
     <p>Vul hieronder je e-mailadres in als je in contact wilt komen met mij.</p>
 
+ <div id="cookie-banner">
+
+        <p id="cookie-text">
+            Wij gebruiken cookies. Accepteer je onze cookies?
+        </p>
+
+        <button id="accept-button" onclick="acceptCookies()">
+            Accepteren
+        </button>
+
+        <button id="refuse-button" onclick="refuseCookies()">
+            Echt niet
+        </button>
+
+        <button id="refuse-again-button" onclick="refuseAgain()">
+            Nog steeds niet
+        </button>
+        </div>
+
     <form class="email-form">
         <label for="email">Jouw e-mailadres:</label>
               
@@ -222,8 +241,8 @@
 </section>
 
   <footer>
-    <p>Gemaakt door Joshua Paulina</p>
+    <p id="footer-text"></p>
   </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
