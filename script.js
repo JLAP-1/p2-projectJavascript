@@ -1,4 +1,23 @@
 
+document.addEventListener("DOMContentLoaded", function () {
+
+    const article = document.querySelector(".article-content");
+    const readingTime = document.getElementById("reading-time");
+
+    if (article && readingTime) {
+
+        const text = article.innerText;
+
+        const words = text.trim().split(/\s+/).length;    
+        const wordsPerMinute = 200;
+
+        const readingTimeMinutes = Math.ceil(words / wordsPerMinute);
+
+        readingTime.innerHTML = readingTimeMinutes + " min lezen";
+    }
+
+});
+
 
 function acceptCookies() {
     document.getElementById("cookie-text").innerHTML =
@@ -43,3 +62,4 @@ footerText.innerHTML =
     "© " + currentYear +
     " | " + myName +
     " | " + "Totaal " + totalDays + " dagen";
+
