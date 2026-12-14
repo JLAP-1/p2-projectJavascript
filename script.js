@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", function () {
 
     const article = document.querySelector(".article-content");
@@ -17,7 +16,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
-
 
 function acceptCookies() {
     document.getElementById("cookie-text").innerHTML =
@@ -56,10 +54,35 @@ let totalDays = workDays * linesPerDay;
 console.log(totalDays);
 let footerText = document.getElementById("footer-text");
 
-let greeting = "Hoi " + myName + "!";
+let greeting2 = "Hoi " + myName + "!";
 
 footerText.innerHTML =
     "© " + currentYear +
     " | " + myName +
     " | " + "Totaal " + totalDays + " dagen";
 
+let hour = new Date().getHours();
+let day = new Date().getDay();
+
+let greeting = document.getElementById("greeting");
+
+if (hour < 6) {
+    greeting.innerHTML = "🌙 Nog wakker? Tijd om lekker te slapen!";
+    greeting.style.backgroundColor = "#263653";
+    greeting.style.color = "white";
+
+} else if (hour < 12) {
+    greeting.innerHTML = "🌞 Goedemorgen! Maak er een mooie dag van!";
+    greeting.style.backgroundColor = "#ffe6a3";
+    greeting.style.color = "#684900";
+
+} else if (hour < 18) {
+    greeting.innerHTML = "😎 Goedemiddag! Tijd voor een pauze?";
+    greeting.style.backgroundColor = "#bce8ff";
+    greeting.style.color = "#174b70";
+
+} else {
+    greeting.innerHTML = "🌆 Goedenavond! Tijd om te ontspannen.";
+    greeting.style.backgroundColor = "#d9c9f5";
+    greeting.style.color = "#39245f";
+}
