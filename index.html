@@ -1,248 +1,270 @@
+
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Joshua's Portfolio</title>
-  <link rel="stylesheet" href="css/portofo.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshua's Portfolio</title>
+    <link rel="stylesheet" href="css/portofo.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
+
 <nav>
- <ul>
-    <li><a href="#home">Home</a></li>
-    <li><a href="#info">Info</a></li>
-    <li><a href="#hobby">Hobby</a></li>
-    <li><a href="#droom">Mijn droom</a></li>
-    <li><a href="#interview">Interview</a></li>
-    <li><a href="blog.html">Blog</a></li>
-</ul>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#info">Info</a></li>
+        <li><a href="#hobby">Hobby</a></li>
+        <li><a href="#droom">Mijn droom</a></li>
+        <li><a href="#interview">Interview</a></li>
+        <li><a href="blog.html">Blog</a></li>
+    </ul>
 </nav>
-<h2 id="greeting">Hallo!</h2>
-  <section id="home">
+
+<section id="home">
+
+    <h2 id="greeting">Hallo!</h2>
+
+    <h1 id="main-title">
+        Goedemorgen! Welkom op mijn portfolio.
+    </h1>
+
+    <button id="theme-button" onclick="toggleTheme()">Dark</button>
+    <p id="theme-message"></p>
+
     <h1>Joshua's Portfolio</h1>
 
-    <img class="fotovzelf" src="css/foto/Schermafbeelding 2026-11-09 132130.png" alt="">
-
+    <img class="fotovzelf"
+         src="css/foto/Schermafbeelding 2026-11-09 132130.png"
+         alt="Foto van Joshua">
 
     <div class="rij">
-      <div class="blok">
-       <iframe src="https://www.youtube.com/embed/salY_Sm6mv4" frameborder="0"></iframe>
+        <div class="blok">
+            <iframe src="https://www.youtube.com/embed/salY_Sm6mv4"
+                    title="YouTube-video"
+                    frameborder="0"
+                    allowfullscreen></iframe>
+        </div>
+
+        <div class="blok">
+            <h3>Links</h3>
+            <ul>
+                <li><a href="#info">Info</a></li>
+                <li><a href="#hobby">Hobby</a></li>
+                <li><a href="#droom">Mijn droom</a></li>
+                <li><a href="#interview">Interview</a></li>
+            </ul>
+        </div>
     </div>
 
-      <div class="blok">
-        <h3>Links</h3>
-        <ul>
-          <li><a href="#info">Info</a></li>
-          <li><a href="#hobby">Hobby</a></li>
-          <li><a href="#droom">Mijn droom</a></li>
-          <li><a href="#interview">Interview</a></li>
-        </ul>
-      </div>
-    </div>
-  </section>
+</section>
 
-  <section id="info">
+<section id="info">
     <h2>Mijn informatie</h2>
 
     <div class="blok">
-      <p>Naam: Joshua Paulina</p>
-      <p>Leeftijd: 17 jaar</p>
-      <p>Diploma's: Kader diploma, MBO2 loodgieter diploma</p>
-      <p>E-mail:Joshuapaulina09@gmail.com</p>
-      <p>Telefoon: +31 624272542</p>
-      <p>E-mail verzorger: Antonietatomas20@hotmail.com</p>
-      <p>Nummer verzorger: +31 611778820</p>
-      <p>Woonplaats: Rotterdam, Lombardijen</p>
+        <p>Naam: Joshua Paulina</p>
+        <p>Leeftijd: 17 jaar</p>
+        <p>Diploma's: Kader diploma, MBO2 loodgieter diploma</p>
+        <p>E-mail: Joshuapaulina09@gmail.com</p>
+        <p>Telefoon: +31 624272542</p>
+        <p>E-mail verzorger: Antonietatomas20@hotmail.com</p>
+        <p>Nummer verzorger: +31 611778820</p>
+        <p>Woonplaats: Rotterdam, Lombardijen</p>
     </div>
-    </section>
+</section>
 
-    <section id="werkervaring">
-      <h2>Werkervaring</h2>
-
+<section id="werkervaring">
+    <h2>Werkervaring</h2>
 
     <div class="mofongo">
-      <p>Ik heb een opleiding Installatie & Warmteservice afgerond MBO 2, deed er 2 jaar over met een DLR. heb een diploma ervoor en een diploma VMBO Basis, dus ik kan een deel loodgieters/Monteur werk. los van dat in een supermarkt gewerkt. verder een paar opdrachten html-css coding op school. dat is enigste werkervaring die ik heb.</p>
-    
-        <table>
-      <tr>
-        <th></th>
-        <th>Opleiding 1</th>
-        <th>Opleiding 2</th>
-      </tr>
-      <tr>
-        <th>School</th>
-        <td>TCR RDM Campus</td>
-        <td>TCR Schiedamseweg</td>
-      </tr>
-      <tr>
-        <th>Niveau</th>
-        <td>MBO 2</td>
-        <td>MBO 4</td>
-      </tr>
-      <tr>
-        <th>Opleiding</th>
-        <td>Installatie Monteur</td>
-        <td>Software Development</td>
-      </tr>
-    </table>
-    </div>
+        <p>
+            Ik heb een opleiding Installatie & Warmteservice afgerond
+            MBO 2, deed er 2 jaar over met een DLR. Ik heb een diploma
+            ervoor en een diploma VMBO Basis, dus ik kan een deel
+            loodgieters-/monteurwerk. Los daarvan heb ik in een supermarkt
+            gewerkt. Verder heb ik een paar opdrachten HTML/CSS-coding
+            op school gedaan. Dat is mijn enige werkervaring.
+        </p>
 
-    
+        <table>
+            <tr>
+                <th></th>
+                <th>Opleiding 1</th>
+                <th>Opleiding 2</th>
+            </tr>
+            <tr>
+                <th>School</th>
+                <td>TCR RDM Campus</td>
+                <td>TCR Schiedamseweg</td>
+            </tr>
+            <tr>
+                <th>Niveau</th>
+                <td>MBO 2</td>
+                <td>MBO 4</td>
+            </tr>
+            <tr>
+                <th>Opleiding</th>
+                <td>Installatie Monteur</td>
+                <td>Software Development</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
 <section class="projecten" id="projecten">
     <h2>Mijn projecten</h2>
 
     <div class="projecten-container">
-
         <div class="project-box">
-            <img src="schermafbeelding 2026-10-30 142334.png" alt="">
+            <img src="schermafbeelding 2026-10-30 142334.png" alt="Project 1">
         </div>
 
         <div class="project-box">
-            <img src="" alt="Project 2">
+            <p>Project 2</p>
         </div>
 
         <div class="project-box">
-            <img src="" alt="Project 3">
+            <p>Project 3</p>
         </div>
 
         <div class="project-box">
-            <img src="" alt="Project 4">
+            <p>Project 4</p>
         </div>
 
         <div class="project-box">
-            <img src="" alt="Project 5">
+            <p>Project 5</p>
         </div>
 
         <div class="project-box">
-            <img src="" alt="Project 6">
+            <p>Project 6</p>
         </div>
+    </div>
 </section>
 
-  <section id="hobby">
+<section id="hobby">
     <h2>Hobby</h2>
 
     <div class="rij">
-      <div class="blok">
-        <h3>Dagelijkse leven</h3>
-        <p>ik doe niet veel, ik heb dagen waar ik naar school ga, terug kom eventjes iets eten. dan gamen of met vrienden chillen, andere dagen slaap ik, soms leer ik iets over roblox games. meestal game ik na school.</p>
-      </div>
+        <div class="blok">
+            <h3>Dagelijkse leven</h3>
+            <p>Ik doe niet veel. Ik heb dagen waarop ik naar school ga,
+            thuiskom, iets eet en daarna game of met vrienden chill.
+            Andere dagen slaap ik of leer ik iets over Roblox-games.
+            Meestal game ik na school.</p>
+        </div>
 
-      <div class="blok">
-        <h3>Sport</h3>
-        <p>Kickbox, ik kickbox in mijn vrije tijd, ik deed vroeger voetbal maar ben gestopt i.v.m veel blessures en geen liefde voor de sport.</p>
-      </div>
+        <div class="blok">
+            <h3>Sport</h3>
+            <p>Kickboksen. Ik kickboks in mijn vrije tijd. Ik deed vroeger
+            voetbal, maar ben gestopt vanwege veel blessures en omdat
+            ik de sport niet meer leuk vond.</p>
+        </div>
     </div>
 
     <div class="rij">
-      <div class="blok">
-        <h3>Familie en vrienden</h3>
-        <p>Ik woon met mijn Moeder, Zus, Tante en een hondje. En 3 vrienden waarmee ik vaker chill. Meer niet te voegen</p>
-      </div>
+        <div class="blok">
+            <h3>Familie en vrienden</h3>
+            <p>Ik woon met mijn moeder, zus, tante en een hondje.
+            Ik heb ook drie vrienden met wie ik vaker chill.</p>
+        </div>
 
-      <div class="blok">
-        <h3>In mijn eentje</h3>
-        <p>Gaming, of ik doe mijn schoolwerk die ik achterloop, anders slaap ik of chill ik met vrienden.</p>
-      </div>
+        <div class="blok">
+            <h3>In mijn eentje</h3>
+            <p>Gaming, schoolwerk inhalen, slapen of chillen met vrienden.</p>
+        </div>
     </div>
-  </section>
+</section>
 
-  <section id="droom">
+<section id="droom">
     <h2>Mijn droom</h2>
 
     <div class="blok">
-      <p>Mijn droom is om een game te maken, met AI of zonder AI, met een team of in mijn eentje, ik wou altijd al wel een game maken,
-        iets wat mijn werk laat zien in een vorm waarvan ik het meeste hou, een spel. alleen is er 1 probleem, AI neemt veel banen over in coding dus ik moet of in mijn eigen individuele tijd een game maken of cybersecurity opleiding volgen in HBO      </p>
-      <p>Rijk zijn zou ik ook willen natuurlijk. Helaas komt dat niet zo makkelijk.</p>
+        <p>
+            Mijn droom is om een game te maken, met AI of zonder AI,
+            met een team of in mijn eentje. Ik wou altijd al een game
+            maken: iets wat mijn werk laat zien in een vorm waarvan ik
+            het meeste hou, een spel. Alleen is er één probleem: AI neemt
+            veel banen over in coding. Dus ik moet in mijn eigen vrije tijd
+            een game maken of een cybersecurityopleiding volgen op het HBO.
+        </p>
+        <p>Rijk zijn zou ik ook willen natuurlijk. Helaas komt dat niet zo makkelijk.</p>
     </div>
-  </section>
+</section>
 
-  <section id="interview">
+<section id="interview">
     <h2>Interview</h2>
 
     <div class="blok">
-      <h3>1. Waarom volg je de opleiding Software Developer?</h3>
-      <p>Coderen en designen heeft veel baanopties.</p>
+        <h3>1. Waarom volg je de opleiding Software Developer?</h3>
+        <p>Coderen en designen heeft veel baanopties.</p>
     </div>
 
     <div class="blok">
-      <h3>2. Wat wil je na jouw opleiding volgen?</h3>
-      <p>Ik wil HBO volgen op de gaming of cybersecurity.</p>
+        <h3>2. Wat wil je na jouw opleiding volgen?</h3>
+        <p>Ik wil HBO volgen op de gaming of cybersecurity.</p>
     </div>
 
     <div class="blok">
-      <h3>3. Wat is jouw einddoel?</h3>
-      <p>Een flexibele, comfortabele baan waar ik thuis of op kantoor kan werken.</p>
+        <h3>3. Wat is jouw einddoel?</h3>
+        <p>Een flexibele, comfortabele baan waar ik thuis of op kantoor kan werken.</p>
     </div>
 
     <div class="blok">
-      <h3>4. Wat motiveert jou?</h3>
-      <p>Mijn toekomst. Niemand wil leven in een huis of straat zonder geld.</p>
+        <h3>4. Wat motiveert jou?</h3>
+        <p>Mijn toekomst. Niemand wil leven in een huis of straat zonder geld.</p>
     </div>
 
     <div class="blok">
-      <h3>5. Hoezo gaming of cybersecurity?</h3>
-      <p>cybersecurity is iets wat mijn oom als werk doet, ik hoor dat het heel flexibel werk is...zelf weet ik er niks van los van dat het leuk maar moeilijk is en dat het goed betaalt, gaming is meer omdat ik van gamen hou en mijn droom is een game maken, alleen ik ben bang dat AI mijn baan pakt!</p>
-
+        <h3>5. Hoezo gaming of cybersecurity?</h3>
+        <p>
+            Cybersecurity is iets wat mijn oom als werk doet. Ik hoor dat
+            het heel flexibel werk is. Zelf weet ik er nog niet veel van,
+            behalve dat het leuk maar moeilijk is en goed betaalt.
+            Gaming is meer omdat ik van gamen hou en mijn droom is om
+            een game te maken. Alleen ben ik bang dat AI mijn baan pakt!
+        </p>
     </div>
-  </section>
+</section>
 
 <section class="email-section">
     <p>Vul hieronder je e-mailadres in als je in contact wilt komen met mij.</p>
 
- <div id="cookie-banner">
+    <div id="cookie-banner">
+        <p id="cookie-text">Wij gebruiken cookies. Accepteer je onze cookies?</p>
 
-        <p id="cookie-text">
-            Wij gebruiken cookies. Accepteer je onze cookies?
-        </p>
-
-        <button id="accept-button" onclick="acceptCookies()">
-            Accepteren
-        </button>
-
-        <button id="refuse-button" onclick="refuseCookies()">
-            Echt niet
-        </button>
-
-        <button id="refuse-again-button" onclick="refuseAgain()">
-            Nog steeds niet
-        </button>
-        </div>
+        <button id="accept-button" onclick="acceptCookies()">Accepteren</button>
+        <button id="refuse-button" onclick="refuseCookies()">Echt niet</button>
+        <button id="refuse-again-button" onclick="refuseAgain()">Nog steeds niet</button>
+    </div>
 
     <form class="email-form">
         <label for="email">Jouw e-mailadres:</label>
-              
+        <input type="email" id="email" name="email"
+               placeholder="naam@example.com" required>
 
-        <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="naam@example.com"
-            required
-        >
-            <label for="Mobiele Nummer"></label>
-            <input type="number"
-                   id="Number"
-                   name="Telefoon nummer"
-                   placeholder="Telefoon Nummer">
-                   <label for="vraag"></label>
-                   <input type="text"
-                          id="vraag mij iets!"
-                          name="Typ je vraag"
-                          placeholder="Typ je vraag">
-            
+        <label for="Number">Mobiele nummer:</label>
+        <input type="tel" id="Number" name="Telefoon nummer"
+               placeholder="Telefoonnummer">
+
+        <label for="vraag">Typ je vraag:</label>
+        <input type="text" id="vraag" name="Typ je vraag"
+               placeholder="Typ je vraag">
+
         <div class="email-confirm">
             <input type="checkbox" id="confirm" required>
             <label for="confirm">Ik bevestig mijn e-mailadres.</label>
-
         </div>
 
         <button type="submit">Versturen</button>
     </form>
 </section>
 
-  <footer>
+<footer>
     <p id="footer-text"></p>
-  </footer>
-<script src="script.js"></script>
+</footer>
+
 </body>
 </html>

@@ -86,3 +86,65 @@ if (hour < 6) {
     greeting.style.backgroundColor = "#d9c9f5";
     greeting.style.color = "#39245f";
 }
+
+let isDark = false;
+let clickCount = 0;
+
+function lightMode() {
+    document.body.classList.remove("dark-mode");
+    document.body.classList.remove("disco-mode");
+
+    document.getElementById("main-title").innerHTML =
+        "Goedemorgen! Welkom op mijn portfolio.";
+}
+function darkMode() {
+    document.body.classList.remove("disco-mode");
+    document.body.classList.add("dark-mode");
+
+    document.getElementById("main-title").innerHTML =
+        "Welkom in gamer mode.";
+}
+
+function discoMode() {
+    document.body.classList.remove("dark-mode");
+    document.body.classList.add("disco-mode");
+
+    document.getElementById("main-title").innerHTML =
+        "Disco mode geactiveerd!";
+}
+
+function toggleTheme() {
+    clickCount = clickCount + 1;
+
+    if (clickCount >= 20) {
+        discoMode();
+
+        document.getElementById("theme-message").innerHTML =
+            "Oke, je zit vast als NPC. Disco mode geactiveerd!";
+
+    } else if (isDark === false) {
+
+        darkMode();
+        isDark = true;
+
+        document.getElementById("theme-button").innerHTML = "Light";
+
+        if (clickCount >= 10) {
+            document.getElementById("theme-message").innerHTML =
+                "Bro, kies gewoon.";
+        }
+
+    } else {
+        lightMode();
+        isDark = false;
+        document.getElementById("theme-button").innerHTML = "Dark";
+
+        if (clickCount >= 10) {
+            document.getElementById("theme-message").innerHTML =
+                "Bro, kies gewoon.";
+        }
+        }
+ }
+
+lightMode();
+document.getElementById("theme-button").innerHTML = "Dark";
