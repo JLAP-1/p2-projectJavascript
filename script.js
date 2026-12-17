@@ -87,64 +87,46 @@ if (hour < 6) {
     greeting.style.color = "#39245f";
 }
 
+let mainTitle = document.getElementById("main-title")
+
+function lightMode() {
+document.body.style.backgroundColor = "#eaf6ff"
+document.body.style.color = "black"
+mainTitle.innerHTML = "welkom bij mijn soul society."
+}
+
+
+function darkMode() {
+document.body.style.backgroundColor = "black"
+document.body.style.color = "white"
+mainTitle.innerHTML = "welkom bij mijn soul socksietiti."
+}
+
 let isDark = false;
 let clickCount = 0;
 
-function lightMode() {
-    document.body.classList.remove("dark-mode");
-    document.body.classList.remove("disco-mode");
-
-    document.getElementById("main-title").innerHTML =
-        "Goedemorgen! Welkom op mijn portfolio.";
-}
-function darkMode() {
-    document.body.classList.remove("disco-mode");
-    document.body.classList.add("dark-mode");
-
-    document.getElementById("main-title").innerHTML =
-        "Welkom in gamer mode.";
-}
-
-function discoMode() {
-    document.body.classList.remove("dark-mode");
-    document.body.classList.add("disco-mode");
-
-    document.getElementById("main-title").innerHTML =
-        "Disco mode geactiveerd!";
-}
+let themeButton = document.getElementById("theme-button");
 
 function toggleTheme() {
-    clickCount = clickCount + 1;
-
-    if (clickCount >= 20) {
-        discoMode();
-
-        document.getElementById("theme-message").innerHTML =
-            "Oke, je zit vast als NPC. Disco mode geactiveerd!";
-
-    } else if (isDark === false) {
-
-        darkMode();
-        isDark = true;
-
-        document.getElementById("theme-button").innerHTML = "Light";
-
-        if (clickCount >= 10) {
-            document.getElementById("theme-message").innerHTML =
-                "Bro, kies gewoon.";
-        }
-
+    if (isDark === false) {
+        darkMode()
+        isDark = true
+        themeButton.innerHTML = "Light"
     } else {
-        lightMode();
-        isDark = false;
-        document.getElementById("theme-button").innerHTML = "Dark";
+        lightMode()
+        isDark = false 
+        themeButton.innerHTML = "Dark"
+    }
 
-        if (clickCount >= 10) {
-            document.getElementById("theme-message").innerHTML =
-                "Bro, kies gewoon.";
-        }
-        }
- }
 
-lightMode();
-document.getElementById("theme-button").innerHTML = "Dark";
+clickCount = clickCount + 1;
+let themeMessage = document.getElementById("theme-message");
+
+if (clickCount >= 20) {
+    document.body.style.background = "linear-gradient(90deg, #e53030, #14d7e8, #20e237)";
+document.body.style.color = "#f7be04"; 
+themeMessage.innerHTML = "time for 67"
+} else if (clickCount >= 10) {
+    themeMessage.innerHTML = "niet mij boos maken."
+}
+}
