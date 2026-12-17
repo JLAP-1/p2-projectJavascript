@@ -130,3 +130,33 @@ themeMessage.innerHTML = "time for 67"
     themeMessage.innerHTML = "niet mij boos maken."
 }
 }
+
+const menuButton = document.getElementById("menu-button");
+const menu = document.getElementById("menu");
+
+let menuOpen = false;
+
+if (menuButton && menu) {
+    menuButton.addEventListener("click", toggleMenu);
+
+    menu.addEventListener("click", function (event) {
+        if (menuOpen && event.target.closest("a")) {
+            toggleMenu();
+        }
+    });
+}
+
+function toggleMenu() {
+
+    if (menuOpen === false) {
+
+        menu.classList.add("open");
+        menuButton.innerHTML = "✕";
+        menuOpen = true;
+
+    } else {
+        menu.classList.remove("open");
+        menuButton.innerHTML = "☰";
+        menuOpen = false;
+    }
+}
