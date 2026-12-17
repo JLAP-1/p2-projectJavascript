@@ -160,3 +160,30 @@ function toggleMenu() {
         menuOpen = false;
     }
 }
+
+let birthYear = 2009;
+let age = new Date().getFullYear() - birthYear;
+
+let days = age * 365;
+let games = (age - 10) * 365 * 2;
+let sport = (age - 15) * 52 * 2;
+let sleep = days * 8;
+
+function setupCard(name, number, unit) {
+    let card = document.getElementById("card-" + name);
+    let answer = document.getElementById("answer-" + name);
+
+    if (!card || !answer) return;
+
+    answer.innerHTML = number.toLocaleString("nl-NL") + " " + unit;
+
+    card.addEventListener("click", function () {
+        card.classList.add("open");
+        answer.style.display = "block";
+    });
+}
+
+setupCard("days", days, "dagen");
+setupCard("games", games, "uur");
+setupCard("sport", sport, "trainingen");
+setupCard("sleep", sleep, "uur");
